@@ -36,3 +36,6 @@ https://github.com/siddheshmore12/Project-1-Part3/blob/b8421c3c71ec0ffb57394fb70
 ---
 
 By the end of this process, we had our static website live on AWS S3, and it was accessible via the provided URL. The setup was smooth, and now we have a solid understanding of how S3 can be used to host static websites.
+
+Link to the YouTube Video:
+https://youtu.be/q1uqr_k5izE
