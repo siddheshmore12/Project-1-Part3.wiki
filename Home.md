@@ -39,3 +39,6 @@ By the end of this process, we had our static website live on AWS S3, and it was
 
 Link to the YouTube Video:
 https://youtu.be/q1uqr_k5izE
+
+Link to the URl:
+https://aws-websystem-project1.s3.us-west-1.amazonaws.com/Group9_Project-main1/index.html
